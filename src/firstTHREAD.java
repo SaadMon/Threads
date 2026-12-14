@@ -9,11 +9,11 @@ public class firstTHREAD extends Thread{
 
         while(isAlive()){
             dt= new Date();
-            System.out.println(dt.getHours() +" "+dt.getMinutes()+" "+dt.getSeconds());
+            System.out.println("firstTHREAD : "+dt.getHours() +" "+dt.getMinutes()+" "+dt.getSeconds());
             try {
                 Thread.sleep(1000);
             }catch (InterruptedException ex){
-
+                break;
             }
         }
 
